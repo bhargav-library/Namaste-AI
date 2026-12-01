@@ -1,0 +1,131 @@
+Important Concepts & Questions – Vectorisation and Embeddings
+
+I've extracted the concepts and questions strictly from your handwritten notes and the discussion so far. I haven't added unrelated topics or extra questions.
+
+Part 1: Important concepts
+
+1. Vectorisation
+
+Definition: Vectorisation is the process of converting information into numerical vectors.
+
+- It converts information into a form computers can process.
+
+- Computers can then perform mathematical operations on that information.
+
+2. Ranking items using properties
+
+We can represent different items using numerical values based on their properties.
+
+In your example, we rank fruits and vegetables using three properties:
+
+1. Sweetness
+
+2. Size
+
+3. Crunchiness
+
+Item	Sweetness	Size	Crunchiness
+
+Apple	0.7	0.4	0.8
+
+Banana	0.8	0.6	0.2
+
+Carrot	0.2	0.5	0.9
+
+Watermelon	0.6	0.9	0.5
+
+Each item is represented as a vector containing three numerical values.
+
+For example:
+
+\[
+Apple = [0.7, 0.4, 0.8]
+\]
+
+Here:
+- 0.7 represents sweetness.
+- 0.4 represents size.
+- 0.8 represents crunchiness.
+
+3. Embedding
+
+Definition: An embedding is a learned numerical representation of an item that captures useful relationships with other items.
+
+Important points:
+- Embeddings represent words or items as numerical vectors.
+- These vectors capture useful relationships between items.
+- Modern embedding models use thousands of dimensions.
+- These dimensions are learned from data.
+
+4. Important distinction
+Embedding is not the meaning of a word.
+
+An embedding is a numerical representation of a word or item. It captures useful relationships with other items rather than being the actual meaning itself.
+
+Part 2: Important questions and answers
+Important for revision
+Q1. What is vectorisation?
+
+Vectorisation is the process of converting information into numerical vectors so that computers can perform mathematical operations on it.
+
+Q2. Why is vectorisation important?
+
+It converts information into a numerical form that computers can process and perform mathematical operations on.
+
+Q3. How can we represent an item using a vector?
+
+We can assign numerical values to an item based on its properties and represent those values as a vector.
+
+Q4. In the fruit-ranking example, which three properties are considered?
+1. Sweetness
+2. Size
+3. Crunchiness
+Q5. Represent an apple using the given numerical vector.
+\[
+Apple = [0.7, 0.4, 0.8]
+\]
+
+Q6. What is an embedding?
+
+An embedding is a learned numerical representation of an item that captures useful relationships with other items.
+
+Q7. Are embeddings manually assigned or learned?
+
+Embeddings are learned from data.
+
+Q8. How many dimensions do modern embedding models use?
+
+Modern embedding models use thousands of dimensions.
+
+Q9. What do the dimensions in an embedding represent?
+
+They represent learned numerical features that help capture useful relationships between items.
+
+Q10. Is an embedding the actual meaning of a word?
+
+No. An embedding is a numerical representation of a word or item that captures useful relationships with other items. It is not the actual meaning of the word.
+
+Part 3: Quick revision
+Concept	Remember this
+Vectorisation	Converting information into numerical vectors
+Numerical vector	A collection of numerical values
+Properties	Sweetness, size and crunchiness
+Embedding	Learned numerical representation
+Dimensions	Learned from data
+Modern embeddings	Thousands of dimensions
+Purpose of embedding	Capturing useful relationships between items
+
+Part 4: Important definitions to remember
+These are the three definitions worth memorising from your notes.
+
+1. Vectorisation
+
+Vectorisation is the process of converting information into numerical vectors.
+
+2. Embedding
+
+An embedding is a learned numerical representation of an item that captures useful relationships with other items.
+
+3. Dimensions
+
+Dimensions are the numerical components of an embedding, learned from data.
