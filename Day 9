@@ -106,6 +106,7 @@ Q10. Is an embedding the actual meaning of a word?
 No. An embedding is a numerical representation of a word or item that captures useful relationships with other items. It is not the actual meaning of the word.
 
 Part 3: Quick revision
+
 Concept	Remember this
 Vectorisation	Converting information into numerical vectors
 Numerical vector	A collection of numerical values
