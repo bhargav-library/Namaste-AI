@@ -63,6 +63,7 @@ Embedding is not the meaning of a word.
 An embedding is a numerical representation of a word or item. It captures useful relationships with other items rather than being the actual meaning itself.
 
 Part 2: Important questions and answers
+
 Important for revision
 Q1. What is vectorisation?
 
@@ -108,6 +109,7 @@ No. An embedding is a numerical representation of a word or item that captures u
 Part 3: Quick revision
 
 Concept	Remember this
+
 Vectorisation	Converting information into numerical vectors
 Numerical vector	A collection of numerical values
 Properties	Sweetness, size and crunchiness
@@ -117,6 +119,7 @@ Modern embeddings	Thousands of dimensions
 Purpose of embedding	Capturing useful relationships between items
 
 Part 4: Important definitions to remember
+
 These are the three definitions worth memorising from your notes.
 
 1. Vectorisation
