@@ -62,9 +62,10 @@ Embedding is not the meaning of a word.
 
 An embedding is a numerical representation of a word or item. It captures useful relationships with other items rather than being the actual meaning itself.
 
-Part 2: Important questions and answers
+Part 2
 
 Important for revision
+
 Q1. What is vectorisation?
 
 Vectorisation is the process of converting information into numerical vectors so that computers can perform mathematical operations on it.
