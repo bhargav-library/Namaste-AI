@@ -107,7 +107,7 @@ Q10. Is an embedding the actual meaning of a word?
 
 No. An embedding is a numerical representation of a word or item that captures useful relationships with other items. It is not the actual meaning of the word.
 
-Part 3: Quick revision
+Part 3: 
 
 Concept	Remember this
 
@@ -119,7 +119,7 @@ Dimensions	Learned from data
 Modern embeddings	Thousands of dimensions
 Purpose of embedding	Capturing useful relationships between items
 
-Part 4: Important definitions to remember
+Part 4: 
 
 These are the three definitions worth memorising from your notes.
 
